@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Shelby-Bin
+
+Shelby-Bin is a decentralized, Web3-native alternative to Pastebin, built using Next.js and Tailwind CSS. It leverages the `@shelby-protocol/sdk` to securely upload and store text snippets on the decentralized Shelby Network!
+
+## Why Shelby-Bin?
+
+Traditional pastebins rely on centralized servers, which can be taken down or altered. Shelby-Bin ensures your data is stored immutably and decentrally on Shelby Network. Simply write your code or text, upload, and instantly receive a decentralized Blob ID. 
+
+## Motivation (Early Access Application)
+
+This project has been developed as a showcase for integrating the **@shelby-protocol/sdk** for decentralized storage and retrieval. It is submitted in application for the Early Access program, demonstrating a real-world use case of the Shelby decentralized network.
+
+## Tech Stack
+- **Frontend**: Next.js (App Router), React, Tailwind CSS
+- **Backend**: Next.js Route Handlers
+- **Network**: `@shelby-protocol/sdk`, `ethers`
 
 ## Getting Started
 
-First, run the development server:
-
+1. Initialize your local environment variables in `.env.local`:
 ```bash
+NEXT_PUBLIC_RPC_URL=https://rpc.testnet.aptos.network
+PRIVATE_KEY=your_testnet_private_key_here
+```
+
+2. Run the application locally:
+```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Usage
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Paste your text or code in the main input area.
+2. Click "Save to Shelby".
+3. Wait for the transaction to be processed on the blockchain.
+4. Copy the secure `Blob ID` returned for future access and sharing.
